@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: Georgia, "Cormorant Garamond", serif;
+  --font-cursive: "Brush Script MT", "Great Vibes", cursive;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Inter", sans-serif;
+
+  --color-fundo-principal: #FFF9F7;
+  --color-fundo-alternativo: #FFF4EF;
+  --color-texto-principal: #45342F;
+  --color-texto-secundario: #6E5A55;
+  --color-rosa: #E88DA4;
+  --color-rosa-claro: #F6D7DE;
+  --color-vermelho-suave: #D86565;
+  --color-dourado: #CDA56A;
+  --color-verde-folhas: #7A9270;
+}
+
+/* Custom delicate styles to evoke paper and a letters feel with noise overlay */
+.paper-texture {
+  background-color: var(--color-fundo-principal);
+}
+
+.card-paper {
+  background: #FFFDFC;
+  border: 1px solid rgba(110, 90, 85, 0.1);
+  box-shadow: 0 4px 24px -6px rgba(69, 52, 47, 0.06);
+}
+
+/* Custom scrollbar matching the theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-fundo-principal);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rosa-claro);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rosa);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--color-texto-principal);
+  background-color: var(--color-fundo-principal);
+  font-family: var(--font-sans);
+}
+
